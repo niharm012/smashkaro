@@ -1,0 +1,90 @@
+.contact-page {
+  position: relative;
+  min-height: 100vh;
+  background: url("../assets/contact-bg.webp") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: #fff;
+}
+
+.contact-overlay {
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 15px;
+  padding: 60px 40px;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact-content h1 {
+  color: #f15a24;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.contact-content p {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: #eee;
+  line-height: 1.8;
+}
+
+.contact-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 14px 36px;
+  border-radius: 30px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.whatsapp-btn:hover {
+  background: #1da851;
+  transform: scale(1.05);
+}
+
+/* Call Button */
+.call-btn {
+  background: #f15a24;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 14px 36px;
+  border-radius: 30px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.call-btn:hover {
+  background: #ff7f50;
+  transform: scale(1.05);
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 768px) {
+  .contact-page {
+    background: url("../assets/mobile-bg1.webp") center/cover no-repeat;
+  }
+
+  .contact-overlay {
+    padding: 40px 25px;
+  }
+
+  .contact-content h1 {
+    font-size: 2rem;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+  }
+}

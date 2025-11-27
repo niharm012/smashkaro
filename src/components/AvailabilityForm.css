@@ -1,0 +1,75 @@
+.availability-section {
+  padding: 80px 10%;
+  text-align: center;
+  background: #fff8f4;
+  font-family: "Poppins", sans-serif;
+}
+
+.availability-form {
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+textarea {
+  height: 100px;
+}
+
+.availability-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.day-block {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.slots button {
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #f15a24;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slots button.selected {
+  background: #f15a24;
+  color: white;
+}
+
+.submit-btn {
+  background: #f15a24;
+  color: white;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #ff773f;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .availability-section { padding: 60px 6%; }
+}

@@ -1,0 +1,131 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  z-index: 999;
+  transition: background 0.3s ease;
+}
+
+/* Navbar container layout */
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 8%;
+}
+
+/* ✅ Clickable logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none !important; /* ensures no underline EVER */
+  color: inherit;
+}
+
+.navbar-logo img {
+  width: 50px;
+  height: auto;
+}
+
+.navbar-logo span {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f15a24;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Add subtle hover glow for logo text */
+.navbar-logo:hover span {
+  color: #ff7f50;
+  transition: color 0.3s ease;
+}
+
+/* Desktop nav links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f15a24;
+}
+
+/* Mobile hamburger menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animate hamburger into X */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+/* Mobile menu */
+@media (max-width: 768px) {
+  .navbar {
+    background: #000000df;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.95);
+    gap: 20px;
+    padding: 20px 0;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 1.2rem;
+  }
+}
+
+/* ✅ Marquee clickable area style */
+.marquee-banner-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.marquee-banner-link:hover {
+  cursor: pointer;
+}

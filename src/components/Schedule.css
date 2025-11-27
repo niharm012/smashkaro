@@ -1,0 +1,231 @@
+.schedule {
+  background: linear-gradient(180deg, #fff8f4 0%, #ffffff 100%);
+  padding: 120px 10%;
+  text-align: center;
+  color: #1C1C1C;
+  font-family: "Poppins", sans-serif;
+}
+
+.schedule h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #F15A24;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #444;
+  max-width: 850px;
+  margin: 0 auto 60px;
+  line-height: 1.8;
+}
+
+/* === Table Styling === */
+.table-container {
+  overflow-x: auto;
+  margin-bottom: 50px;
+}
+
+.schedule-table {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.schedule-table th {
+  background-color: #1C1C1C;
+  color: #fff;
+  font-weight: 600;
+  padding: 16px;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.schedule-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  font-size: 1.05rem;
+}
+
+.schedule-table tbody tr:hover {
+  background-color: rgba(255, 102, 0, 0.08);
+  transition: 0.3s;
+}
+
+.schedule-table .type {
+  font-weight: 700;
+  color: #F15A24;
+  background-color: rgba(241, 90, 36, 0.05);
+}
+
+.schedule-table .highlight {
+  background: linear-gradient(90deg, #FF6600 0%, #FF944D 100%);
+  color: #fff;
+  font-weight: 600;
+}
+.schedule-table .highlight:hover {
+  background: linear-gradient(90deg, #FF944D 0%, #FF6600 100%);
+}
+
+/* === Offers Section === */
+.offers {
+  margin: 60px auto;
+  background: #1C1C1C;
+  color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  max-width: 900px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.offers p {
+  font-size: 1.2rem;
+  margin: 12px 0;
+}
+
+.offers strong {
+  color: #FF6600;
+}
+
+.offers span {
+  color: #fff;
+  background: #FF6600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  margin: 0 4px;
+  font-weight: 700;
+}
+
+/* === Location Card === */
+.location {
+  margin-top: 50px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  text-align: left;
+}
+
+.location h4 {
+  font-size: 1.6rem;
+  color: #F15A24;
+  margin-bottom: 10px;
+}
+
+.location p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.7;
+}
+
+.location strong {
+  color: #111;
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .schedule {
+    padding: 100px 5%;
+  }
+  .schedule-table {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .schedule {
+    padding: 80px 20px;
+  }
+
+  .schedule h2 {
+    font-size: 2.3rem;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .offers {
+    padding: 30px 20px;
+  }
+
+  .location {
+    width: 100%;
+    text-align: center;
+  }
+
+  .location p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .schedule h2 {
+    font-size: 1.9rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .offers p {
+    font-size: 1rem;
+  }
+
+
+}
+
+/* === Map Embed === */
+.map-container {
+  margin-top: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* === Google Maps Button (for mobile) === */
+.maps-btn {
+  display: none;
+  margin-top: 20px;
+  background: #f15a24;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 25px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.maps-btn:hover {
+  background: #ff7f50;
+  transform: scale(1.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .location {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .map-container {
+    width: 100%;
+    margin: 20px auto 0;
+  }
+
+  .maps-btn {
+    display: inline-block;
+  }
+}

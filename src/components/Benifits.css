@@ -1,0 +1,128 @@
+.benefits {
+  position: relative;
+  padding: 140px 10% 160px;
+  text-align: center;
+  background: linear-gradient(180deg, #ffffff 0%, #fff6f1 100%);
+  overflow: hidden;
+}
+
+.benefits h2 {
+  color: #F15A24;
+  font-size: 2.8rem;
+  margin-bottom: 80px;
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Floating image layout */
+.benefits-layout {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.floating-img {
+  position: absolute;
+  width: 280px;
+  border-radius: 20px;
+  object-fit: cover;
+  z-index: 5; /* ensures image appears above text card */
+  transition: transform 0.3s ease;
+}
+
+.floating-img:hover {
+  transform: scale(1.05);
+}
+
+.top-left {
+  top: -90px;
+  left: -60px;
+}
+
+.bottom-right {
+  bottom: -70px;
+  right: -150px;
+}
+
+/* Centered text content */
+.benefits-text {
+  position: relative;
+  z-index: 1; /* text card behind floating images */
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 25px;
+  padding: 60px 50px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.benefits-text h3 {
+  font-size: 1.9rem;
+  color: #1C1C1C;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.benefits-text p {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: #333;
+  max-width: 850px;
+  margin: 0 auto 20px;
+}
+
+.benefits-text strong {
+  color: #F15A24;
+}
+
+.benefits-text span {
+  color: #FF7F50;
+  font-weight: 600;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .floating-img {
+    width: 220px;
+  }
+}
+
+/* ✅ HIDE IMAGES COMPLETELY ON MOBILE/TABLET */
+@media (max-width: 768px) {
+  .floating-img {
+    display: none;
+  }
+
+  .benefits {
+    padding: 80px 20px 100px;
+  }
+
+  .benefits h2 {
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+  }
+
+  .benefits-text {
+    padding: 40px 25px;
+  }
+
+  .benefits-text p {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .benefits h2 {
+    font-size: 1.8rem;
+  }
+
+  .benefits-text h3 {
+    font-size: 1.4rem;
+  }
+
+  .benefits-text p {
+    font-size: 0.95rem;
+  }
+}
